@@ -479,7 +479,7 @@ section {
 
 .hero-title {
   font-size: 5rem;
-  line-height: 0.95;
+  line-height: 1;
   margin-bottom: 1.5rem;
   text-transform: uppercase;
 }
@@ -487,20 +487,26 @@ section {
 .hero-title .animated-text-container {
   display: block;
   overflow: hidden;
-  height: 1.1em;
+  height: 1em;
   position: relative;
+  vertical-align: top;
 }
 
 .hero-title .animated-text {
   display: block;
   animation: slideUpDown 8s cubic-bezier(0.76, 0, 0.24, 1) infinite;
-  height: 100%;
+}
+
+.hero-title .animated-text > span {
+  display: block;
+  height: 1em;
+  line-height: 1;
 }
 
 @keyframes slideUpDown {
   0%, 25% { transform: translateY(0); }
-  33%, 58% { transform: translateY(-100%); }
-  66%, 91% { transform: translateY(-200%); }
+  33%, 58% { transform: translateY(-1em); }
+  66%, 91% { transform: translateY(-2em); }
   100% { transform: translateY(0); }
 }
 
